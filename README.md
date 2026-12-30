@@ -11,7 +11,7 @@ B.S. Computer Science & Information Engineering @ **National Taiwan Normal Unive
 
 ### Selected Projects
 
-- **[Voice Arrival-Aware Wi-Fi Aggregation (VAAA)](https://github.com/soraimahiro/wifi-sweet-spot-ns3)** *(C++, ns-3.48, Python, Bash)*
+- **[Voice Arrival-Aware Wi-Fi Aggregation (VAAA)](https://github.com/soraimahiro/wifi-sweet-spot-ns3)** *(C++, ns-3.48, Python, Bash)* · [Experiment Report](https://github.com/soraimahiro/wifi-sweet-spot-ns3/blob/main/docs/experiment.md) · [Algorithm Design](https://github.com/soraimahiro/wifi-sweet-spot-ns3/blob/main/docs/algorithm.md)
   Dynamic IEEE 802.11ac MAC airtime controller capping A-MPDU frame duration before predicted voice arrivals. Benchmarked across 650+ runs under mobility, mixed VoIP/TCP traffic, and ±3 ms jitter — reducing voice deadline misses from 36.57% to 15.32% (+5.25 Mbps TCP) vs. periodic byte-limit baselines and from 13.78% to 2.64% under jitter via arrival-window prediction. *(Authored core C++ controller/predictor PRs `#1`, `#8`, `#9`, `#11` and co-authored an 8-page IEEE-format technical report.)*
 
 - **[SocratesBot: Classroom Socratic Dialogue AI](https://github.com/11501SoftwareEngineering/11501SoftwareEngineering-SocratesBot)** *(Python, FastAPI, LLM APIs)*
